@@ -1,0 +1,7 @@
+
+LlamaIndex
+
+	Router Query Engine - Its a subsystem (LLM) which takes user's query and then determines which data source to choose. Each data source is like a tool for the router LLM. The model then uses the tool to respond to user's query
+
+	Note: As a developer we must of course add description and other metadata to all the data sources / tools. Note that these tools are essentially functions which perform complex tasks specific to your business need.
+
